@@ -4,9 +4,10 @@
 
 # ⭐ dreamer-star-ip
 
-**A honey-yellow star character meets minimalist conceptual illustration inspired by editorial cartooning.**
+**Turn one idea into one memorable editorial illustration.**
 
-One image = one idea + generous negative space + three structural hatching areas + a visual contrast hook.
+A reusable AI-agent skill built around 小星妍: a honey-yellow star character,
+generous negative space, structural hatching, and a clear visual contrast.
 
 [![License: MIT](https://img.shields.io/badge/LICENSE-MIT-2ea44f?style=flat-square)](LICENSE)
 ![Version](https://img.shields.io/badge/VERSION-6.2-2ea44f?style=flat-square)
@@ -21,66 +22,67 @@ One image = one idea + generous negative space + three structural hatching areas
 
 </div>
 
-## What It Is
+## Overview
 
-The dreamer-star-ip character, 小星妍, is a slightly tilted, honey-yellow five-pointed star. She has a small curved "Dreamer" wordmark close above her head, hand-drawn hatching on one lower side, and a contextual status glyph such as a light bulb, `?`, crown, cloud, lightning bolt, spark, or speech bubble. She must take part in the image's central action and never appear as decoration.
+`dreamer-star-ip` turns Chinese articles, ideas, and arguments into minimalist
+conceptual illustrations. Instead of decorating a page with a generic image, it
+finds a **cognitive anchor** and expresses it through one focused visual metaphor.
 
-**Best for:** editorial illustrations for Chinese articles, Xiaohongshu posts, presentations, Notion documents, and social media covers. The primary format is 3:4 portrait, with 4:3 and 1:1 also supported.
+The recurring character is **小星妍 (Dreamer Yanyan)**: a slightly tilted,
+honey-yellow five-pointed star with a small curved `Dreamer` wordmark,
+hand-drawn hatching, and a contextual status glyph. She always performs the
+central action; she is never a mascot placed in the corner.
 
-**Not intended for:** portrait-led covers, polished 3D commercial illustration, or presentation-style infographics and architecture diagrams.
+**Visual formula**
 
-## What It Produces
+> One image = one idea + 55–65% negative space + three hatching areas +
+> one clear contrast hook
 
-- A shot list of 4-8 illustration opportunities for an article, each tied to a specific passage and cognitive anchor.
-- A complete 12-block English prompt for every selected scene, including composition, character action, labels, color rules, and anti-slop constraints.
-- A final image when the host agent has access to an image-generation tool; otherwise, a copy-ready prompt for GPT Image, Nano Banana, Midjourney, or another image model.
-- A short placement note explaining where each illustration belongs and why the visual metaphor supports the argument.
+### Best for
 
-## References and Acknowledgements
+- Editorial illustrations for Chinese articles and newsletters
+- Xiaohongshu posts and social media covers
+- Presentation and Notion document visuals
+- Abstract ideas that benefit from a concrete visual metaphor
 
-This project draws on Ian's open-source work in [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations), particularly its approach to extracting cognitive anchors from Chinese writing, building shot lists, and structuring editorial illustration workflows. Thank you to Ian for sharing the methodology.
+### Not designed for
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and license details.
+- Portrait-led or photo-based covers
+- Polished 3D commercial illustration
+- Dense infographics, architecture diagrams, or presentation dashboards
 
-## What This Adds
+## What You Get
 
-Ian Xiaohei Illustrations provides a general workflow for turning Chinese writing into conceptual editorial illustrations. dreamer-star-ip extends that foundation into a reusable character-IP system focused on consistency across a series:
+| Output | What it contains |
+|---|---|
+| Shot list | 4–8 illustration opportunities tied to specific passages and cognitive anchors |
+| Production prompt | A structured 12-block English prompt covering composition, action, labels, color, and anti-slop rules |
+| Final image or copy-ready prompt | The image is generated when the host agent has an image tool; otherwise the complete prompt is returned |
+| Placement note | A short explanation of where the image belongs and how its metaphor supports the argument |
 
-- A complete character specification covering geometry, personality, poses, signatures, companion roles, and failure modes.
-- A 16-glyph state vocabulary across five intent families for expressing what the character is thinking or feeling.
-- A library of 48 reusable actions across five categories, from star-specific visual metaphors to workplace scenarios, each ready to drop into the main prompt structure.
-- Quantified composition rules for 3:4, 4:3, and 1:1 formats, including negative-space ratios, contrast axes, label limits, and hatching placement.
-- A 12-block prompt structure designed to preserve the same visual identity across topics and image models.
-- Tiered P0/P1/P2 quality control for deciding when to regenerate, edit locally, or accept a minor variation.
+## Gallery
 
-The goal is not to replace Ian's broader illustration toolkit. It is to make one original character system more repeatable, inspectable, and extensible.
+<table>
+    <tr>
+        <td><img src="example/71ceb6fd-f2c3-42c4-b419-3e87dc9a2bce.jpeg" width="240" height="320" alt="dreamer-star-ip example: conceptual editorial illustration"></td>
+        <td><img src="example/Gemini_Generated_Image_7yx70x7yx70x7yx7.png" width="240" height="320" alt="dreamer-star-ip example: honey-yellow star character"></td>
+        <td><img src="example/Gemini_Generated_Image_c2j3vhc2j3vhc2j3.png" width="240" height="320" alt="dreamer-star-ip example: minimalist visual metaphor"></td>
+    </tr>
+    <tr>
+        <td><img src="example/Gemini_Generated_Image_r5nht8r5nht8r5nh.png" width="240" height="320" alt="dreamer-star-ip example: editorial composition"></td>
+        <td><img src="example/Screenshot%202026-07-18%20at%204.07.25%E2%80%AFPM.png" width="240" height="320" alt="dreamer-star-ip example: character-led concept"></td>
+        <td><img src="example/Gemini_Generated_Image_w368oyw368oyw368.png" width="240" height="320" alt="dreamer-star-ip example: visual contrast hook"></td>
+    </tr>
+    <tr>
+        <td><img src="example/be47bbf4-6d72-4e60-91fb-be46e41d7380.jpeg" width="240" height="320" alt="dreamer-star-ip example: conceptual scene"></td>
+        <td><img src="example/c29d3e5a-ec58-48a1-a1b1-9c5dad9d6762.jpeg" width="240" height="320" alt="dreamer-star-ip example: negative-space composition"></td>
+        <td><img src="example/e66317aa-5aff-4fed-a55a-6fa4eab4938e.jpeg" width="240" height="320" alt="dreamer-star-ip example: hand-drawn editorial style"></td>
+    </tr>
+</table>
 
-## Project Structure
+## Quick Start
 
-```text
-dreamer-star-ip/
-├── SKILL.md                        Main entry: positioning and five-step workflow
-├── references/
-│   ├── style-dna.md                Visual DNA, color, negative space, and hatching
-│   ├── xiaoxingyan-ip.md           Complete character specification and pose library
-│   ├── status-glyphs.md            16 status glyphs across five families
-│   ├── action-library.md           48 reusable actions across five categories
-│   ├── composition-patterns.md     Composition principles, contrast hooks, and formats
-│   ├── prompt-template.md          12-block English prompt template
-│   └── qa-checklist.md             Post-generation QA and anti-slop checklist
-├── example/                        Nine finished images shown in the gallery below
-├── action-library-preview.html     Visual index for browsing the action library
-├── THIRD_PARTY_NOTICES.md          Upstream attribution and license notice
-└── examples/
-    ├── ai-era-product-interview-v6.2.md   Seven v6.2 prompt examples
-    ├── six-vertical-illustrations.md      Six earlier portrait examples
-    ├── four-poses/                        Pose studies
-    └── ip-manual/                         Character manual
-```
-
-## Usage
-
-### 1. Clone the repository
+### 1. Clone
 
 ```bash
 git clone https://github.com/yanliudesign/dreamer-star-ip.git
@@ -89,7 +91,8 @@ cd dreamer-star-ip
 
 ### 2. Install for your agent
 
-The repository root is already a complete skill directory. Choose the command for your agent:
+The repository root is the skill directory. The commands below create symbolic
+links, so a later `git pull` also updates the installed skill.
 
 | Agent | Personal skill directory | Invoke with |
 |---|---|---|
@@ -151,18 +154,23 @@ ln -s "$(pwd)" "$HOME/.hermes/skills/dreamer-star-ip"
 
 </details>
 
-These macOS/Linux commands create a symbolic link, so `git pull` in the cloned repository updates the installed skill. Restart the agent or begin a new session after installation. For project-only use, place the skill under `.claude/skills/` (Claude Code), `.opencode/skills/` (OpenCode), or `skills/` (OpenClaw) inside that project.
+Restart the agent or begin a new session after installation. For project-only
+use, install the skill inside that project under `.claude/skills/` (Claude Code),
+`.opencode/skills/` (OpenCode), or `skills/` (OpenClaw).
 
-### 3. Choose a workflow
+### 3. Run your first workflow
 
-The examples below use Codex's `$dreamer-star-ip` syntax. With Claude Code, OpenClaw, or Hermes, use `/dreamer-star-ip` instead. In OpenCode, ask the agent to use `dreamer-star-ip`.
+The examples use Codex syntax. Replace `$dreamer-star-ip` with
+`/dreamer-star-ip` in Claude Code, OpenClaw, or Hermes. In OpenCode, ask the
+agent to use `dreamer-star-ip`.
 
-**Plan illustrations without generating images**
+**Plan a series before generating**
 
 ```text
 Use $dreamer-star-ip to analyze the article below. Do not generate images yet.
-Create a shot list of about five illustrations, including placement, cognitive
-anchor, visual metaphor, contrast hook, character action, status glyph, and labels.
+Create a shot list of about five illustrations. For each one, include placement,
+cognitive anchor, visual metaphor, contrast hook, character action, status glyph,
+and labels.
 
 <paste article>
 ```
@@ -171,67 +179,210 @@ anchor, visual metaphor, contrast hook, character action, status glyph, and labe
 
 ```text
 Use $dreamer-star-ip to create four 3:4 editorial illustrations for the article
-below. Give every image a distinct metaphor, generate each image separately, run
-the QA checklist, and include a placement note and reproducible prompt.
+below. Give every image a distinct metaphor, generate each image separately,
+run the QA checklist, and include a placement note and reproducible prompt.
 
 <paste article>
 ```
 
-**Illustrate one concept**
+**Illustrate one idea**
 
 ```text
 Use $dreamer-star-ip to illustrate this idea:
 "Trust is built one piece of evidence at a time."
-Choose a fitting action from the action library and avoid reusing example compositions.
+Choose a fitting action from the action library and do not reuse an example
+composition.
 ```
 
-### Use as a prompt library
+> Image generation depends on the tools available to the agent. If no image
+> tool is available, the skill returns the full prompt instead of claiming that
+> an image was generated.
 
-You can also copy a prompt from [`examples/ai-era-product-interview-v6.2.md`](examples/ai-era-product-interview-v6.2.md) into an image model such as GPT Image, Nano Banana, or Midjourney.
+## How It Works
 
-### Build a scene from the action library
+The skill follows a five-stage workflow:
 
-Open [`action-library-preview.html`](action-library-preview.html) to browse the action library visually, or read [`references/action-library.md`](references/action-library.md) for the complete specifications.
+1. **Extract the cognitive anchor** — identify the judgment, transition, state,
+   process, or metaphor worth illustrating.
+2. **Create a shot list** — define placement, concept, contrast, character
+   action, status glyph, and short labels before generating.
+3. **Build the prompt** — use a 12-block prompt structure with explicit format,
+   composition, color, hatching, and anti-slop constraints.
+4. **Run QA** — evaluate character geometry, participation, negative space,
+   hatching, labels, background, and visual noise.
+5. **Deliver reproducibly** — return the image when possible, the complete
+   prompt, and a placement note.
 
-1. Choose one of the 48 actions based on your topic.
-2. Copy its action description into the `Single visual concept` and `Composition` sections of the main prompt template.
-3. Add one or two short Chinese labels, then generate and review the result against the QA checklist.
+The primary format is **3:4 portrait**. The system also includes composition
+rules for **4:3 landscape** and **1:1 square**.
 
-The five categories cover star-specific actions, general poses, narrative scenario sets, reaction-image foundations, and job-search or workplace situations.
+## The Design System
 
-> Image generation depends on the tools available to your agent. If no image tool is available, the skill returns the complete prompt instead of pretending an image was generated.
+This repository extends a general editorial-illustration workflow into a
+repeatable character-IP system:
 
-## Examples
+- **Character specification** — geometry, personality, poses, signatures,
+  companion relationships, and failure modes
+- **16 status glyphs in five intent families** — a second-read clue showing
+  what the character is thinking or feeling
+- **48 reusable actions in five categories** — star-specific metaphors,
+  general poses, narrative scenes, reaction foundations, and workplace actions
+- **Quantified composition rules** — format, negative-space ratio, contrast
+  axis, label limits, and hatching placement
+- **12-block prompt structure** — consistent identity across topics and image
+  models
+- **P0/P1/P2 quality control** — clear guidance for regenerating, editing
+  locally, or accepting a minor variation
 
-<table>
-    <tr>
-        <td><img src="example/71ceb6fd-f2c3-42c4-b419-3e87dc9a2bce.jpeg" width="240" height="320" alt="dreamer-star-ip example 1"></td>
-        <td><img src="example/Gemini_Generated_Image_7yx70x7yx70x7yx7.png" width="240" height="320" alt="dreamer-star-ip example 2"></td>
-        <td><img src="example/Gemini_Generated_Image_c2j3vhc2j3vhc2j3.png" width="240" height="320" alt="dreamer-star-ip example 3"></td>
-    </tr>
-    <tr>
-        <td><img src="example/Gemini_Generated_Image_r5nht8r5nht8r5nh.png" width="240" height="320" alt="dreamer-star-ip example 4"></td>
-        <td><img src="example/Screenshot%202026-07-18%20at%204.07.25%E2%80%AFPM.png" width="240" height="320" alt="dreamer-star-ip example 5"></td>
-        <td><img src="example/Gemini_Generated_Image_w368oyw368oyw368.png" width="240" height="320" alt="dreamer-star-ip example 6"></td>
-    </tr>
-    <tr>
-        <td><img src="example/be47bbf4-6d72-4e60-91fb-be46e41d7380.jpeg" width="240" height="320" alt="dreamer-star-ip example 7"></td>
-        <td><img src="example/c29d3e5a-ec58-48a1-a1b1-9c5dad9d6762.jpeg" width="240" height="320" alt="dreamer-star-ip example 8"></td>
-        <td><img src="example/e66317aa-5aff-4fed-a55a-6fa4eab4938e.jpeg" width="240" height="320" alt="dreamer-star-ip example 9"></td>
-    </tr>
-</table>
+### Core principles
 
-## Core Principles
+- **One image, one idea.** Never turn the illustration into an infographic.
+- **Keep 55–65% negative space.** Empty space gives the concept room to breathe.
+- **Use exactly three structural hatching areas.** Hatching elsewhere becomes
+  visual noise.
+- **Create a one-second contrast hook.** Examples include top versus bottom,
+  before versus after, definition versus optimization, or individual versus
+  group.
+- **Treat the status glyph as the second-read clue.** It should explain the
+  character's primary thought or feeling without dominating the scene.
+- **Make the character act.** A small jump is better than a static pose;
+  小星妍 must never appear as decoration.
 
-- **One image, one idea.** Do not turn an illustration into an infographic or architecture diagram.
-- **55-65% negative space.** Empty space gives the concept room to breathe.
-- **Three structural hatching areas** at a consistent angle. Hatching elsewhere becomes visual noise.
-- **A clear contrast hook.** Top versus bottom, before versus after, definition versus optimization, or individual versus group should read in a second.
-- **The status glyph is the second-read clue.** Choose the symbol that best answers: "What is she primarily thinking or feeling right now?"
-- **She is always doing something.** Never pose her at attention or use her as decoration. A small jump is better than a static stance.
+## Use It as a Prompt Library
+
+You do not need to install the repository as a skill. You can copy a complete
+prompt from
+[`examples/ai-era-product-interview-v6.2.md`](examples/ai-era-product-interview-v6.2.md)
+into GPT Image, Nano Banana, Midjourney, or another image model.
+
+To build a new scene:
+
+1. Browse [`action-library-preview.html`](action-library-preview.html) or read
+   [`references/action-library.md`](references/action-library.md).
+2. Choose one of the 48 actions based on the topic.
+3. Adapt the action inside the `Single visual concept` and `Composition`
+   sections of [`references/prompt-template.md`](references/prompt-template.md).
+4. Add no more than two short Chinese labels.
+5. Review the output with
+   [`references/qa-checklist.md`](references/qa-checklist.md).
+
+## Repository Guide
+
+```text
+dreamer-star-ip/
+├── SKILL.md                        Main entry and five-stage workflow
+├── references/
+│   ├── style-dna.md                Color, negative space, and hatching
+│   ├── xiaoxingyan-ip.md           Character specification and pose library
+│   ├── status-glyphs.md            16 status glyphs in five families
+│   ├── action-library.md           48 reusable actions in five categories
+│   ├── composition-patterns.md     Contrast hooks and format rules
+│   ├── prompt-template.md          12-block English prompt template
+│   └── qa-checklist.md             QA levels and anti-slop checklist
+├── example/                        Nine finished gallery images
+├── action-library-preview.html     Visual action-library browser
+├── THIRD_PARTY_NOTICES.md          Attribution and third-party notices
+└── examples/
+    ├── ai-era-product-interview-v6.2.md   Seven complete v6.2 prompts
+    ├── six-vertical-illustrations.md      Six earlier portrait prompts
+    ├── four-poses/                        Pose studies
+    └── ip-manual/                         Character manual
+```
+
+## FAQ
+
+### The agent cannot find `dreamer-star-ip`
+
+1. Confirm that the installed path points to this repository:
+
+   ```bash
+   ls -l "$HOME/.claude/skills/dreamer-star-ip"
+   ls -l "${CODEX_HOME:-$HOME/.codex}/skills/dreamer-star-ip"
+   ls -l "$HOME/.config/opencode/skills/dreamer-star-ip"
+   ```
+
+2. Confirm that `SKILL.md` exists at the root of the linked directory.
+3. Restart the agent or open a new session; skill discovery usually happens
+   when a session starts.
+4. Use the platform-specific invocation syntax from the installation table.
+
+### `ln -s` says `File exists`
+
+An installation already exists at that destination. Inspect it with
+`ls -l <path>` before changing anything. If it already points to this clone,
+there is nothing to do. Otherwise, remove only that specific old link and run
+the installation command again.
+
+### How do I update the skill?
+
+```bash
+cd /path/to/dreamer-star-ip
+git pull
+```
+
+You do not need to recreate the symbolic link. Start a new agent session so the
+updated instructions are loaded.
+
+### How do I uninstall it?
+
+Remove only the platform-specific symbolic link, not the cloned repository:
+
+```bash
+rm "$HOME/.claude/skills/dreamer-star-ip"
+```
+
+Replace the path with the appropriate Codex, OpenCode, OpenClaw, or Hermes
+destination when needed.
+
+### Why did I receive a prompt but no image?
+
+The skill defines an illustration workflow but does not include an image model.
+When the current agent has no image-generation tool, it intentionally returns a
+complete prompt. Paste that prompt into GPT Image, Nano Banana, Midjourney, or
+another supported model.
+
+### The Chinese labels are misspelled or garbled
+
+Image models remain inconsistent at rendering Chinese text. Use one or two
+short, common labels. If the illustration is otherwise correct, regenerate or
+inpaint only the label area. When accuracy is critical, generate the artwork
+without labels and add them later in a design tool.
+
+### The result looks too cute, busy, or like an infographic
+
+Run [`references/qa-checklist.md`](references/qa-checklist.md) again. Keep
+55–65% negative space, exactly three controlled hatching areas, no decorative
+sparkles, no large title or legend, and no more than two labels. 小星妍 must
+perform the central action instead of standing beside it.
+
+### Should I regenerate or edit the current image?
+
+- **Regenerate:** incorrect star geometry, honey-yellow color leaking into
+  other elements, wrong background, decorative companion stars, or an
+  oversized status glyph
+- **Edit locally:** incorrect label text, misplaced hatching, or a slightly
+  stiff pose
+- **Usually acceptable:** mildly reduced negative space or an imperfect status
+  glyph that still has the correct color and placement
+
+## Acknowledgements
+
+This project draws on Ian's open-source
+[Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations),
+especially its approach to extracting cognitive anchors from Chinese writing,
+building shot lists, and structuring editorial-illustration workflows.
+
+`dreamer-star-ip` does not replace Ian's broader illustration toolkit. It
+extends the method into a reusable character-IP system focused on consistency
+across a series.
+
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and
+third-party license details.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-The dreamer-star-ip character, status-glyph system, and composition language are open for learning and remixing. Please provide attribution when using them commercially.
+The dreamer-star-ip character, status-glyph system, and composition language
+are open for learning and remixing. Please provide attribution when using them
+commercially.
